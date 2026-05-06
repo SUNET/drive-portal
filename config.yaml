@@ -53,7 +53,7 @@ idps:
   - id: mau
     entityIDs:
       - http://sts.mau.se/adfs/services/trust
-  - id: esh
+  - id: mchs
     entityIDs:
       - https://idp.esh.se/idp/shibboleth
   - id: miun
